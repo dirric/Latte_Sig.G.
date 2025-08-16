@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoraggio Latte signor Giulio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Allattamento sig. G</h1>
+        
+        <form id="poppata-form">
+            <label for="quantita">Quantità (ml):</label>
+            <input type="number" id="quantita" name="quantita" required>
+
+            <label for="orario">Orario:</label>
+            <input type="datetime-local" id="orario" name="orario" required>
+
+            <fieldset>
+                <legend>Fonte del latte:</legend>
+                <input type="radio" id="seno-sx" name="fonte" value="Seno Sinistro" required>
+                <label for="seno-sx">Seno Sinistro</label><br>
+
+                <input type="radio" id="seno-dx" name="fonte" value="Seno Destro">
+                <label for="seno-dx">Seno Destro</label><br>
+
+                <input type="radio" id="biberon" name="fonte" value="Biberon">
+                <label for="biberon">Biberon</label>
+            </fieldset>
+
+            <button type="submit">Salva poppata</button>
+        </form>
+
+        <div id="lista-poppate">
+            <h2>Poppate registrate:</h2>
+            <ul id="elenco"></ul>
+        </div>
+
+        <hr>
+
+        <div class="gestione-dati">
+            <h2>Gestione dati</h2>
+            <button id="download-btn">Scarica dati</button>
+            <div class="upload-section">
+                <input type="file" id="carica-file" accept=".json">
+                <button id="carica-btn">Carica file</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
